@@ -18,10 +18,10 @@ uci set "dhcp.@domain[-1].name=mediafilez.forgecdn.net"
 uci set "dhcp.@domain[-1].ip=3.173.219.112"
 uci add dhcp domain
 uci set "dhcp.@domain[-1].name=upos-sz-mirrorbdb.bilivideo.com"
-uci set "dhcp.@domain[-1].ip=121.22.239.41"
+uci set "dhcp.@domain[-1].ip=60.29.234.41"
 uci add dhcp domain
 uci set "dhcp.@domain[-1].name=upos-sz-mirrorbdb.bilivideo.com"
-uci set "dhcp.@domain[-1].ip=2408:871a:b800:11::7916:ef29"
+uci set "dhcp.@domain[-1].ip=2408:8710:2d:6::3c1d:ea29"
 
 # 检查配置文件pppoe-settings是否存在 该文件由build.sh动态生成
 SETTINGS_FILE="/etc/config/pppoe-settings"
